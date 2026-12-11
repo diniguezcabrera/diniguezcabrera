@@ -1,122 +1,34 @@
-<!---
-diniguezcabrera/diniguezcabrera is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Daniel Iñiguez Cabrera
 
-# Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Daniel Iñiguez
-- 👀 I’m interested in DevOps technologies
-- 🛠️ See my tech stack at <a href="https://stackshare.io/danieliniguezcabrera/my-stack" target="_blank"> stackshare </a>
-- 💻 See my full bio at in my <a href="https://diniguezcabrera.github.io/" target="_blank"> website </a>
-<br/>  
+📍 Madrid, Spain
 
+**Senior DevOps & Platform Engineer · AWS · Google Cloud · Kubernetes**
 
- <!-- Top Skills -->
-## Top Skills
-<div align="center">  
-<a href="https://www.linux.org/" target="_blank">
-  <img src="https://www.vectorlogo.zone/logos/linux/linux-icon.svg" alt="Linux" title="Linux" width="60" height="60"/>
-</a>     
-<a href="https://www.ansible.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/ansible/ansible-icon.svg" alt="Ansible" title="Ansible"
-    width="60" height="60" />
-</a>
-<a href="https://www.terraform.io/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="Terraform"
-    title="Terraform" width="60" height="60" />
-</a>
-<a href="https://about.gitlab.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/gitlab/gitlab-icon.svg" alt="GitLab" title="GitLab" width="60"
-    height="60" />
-</a>
-<a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="aws" title="aws" width="60"
-    height="60" />
-</a>
-<a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" title="bash" width="60"
-    height="60" />
-</a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" alt="docker" title="docker" width="60"
-    height="60" />
-</a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" title="git" width="60"
-    height="60" />
-</a>
-<a href="https://grafana.com" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" title="grafana"
-    width="60" height="60" />
-</a>
-<a href="https://www.jenkins.io" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" title="jenkins"
-    width="60" height="60" />
-</a>
-<a href="https://kubernetes.io" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes"
-    title="kubernetes" width="60" height="60" />
-</a>
-<a href="https://helm.sh/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/helmsh/helmsh-icon.svg" alt="helm" title="helm" width="60"
-    height="60" />
-</a>
-<a href="https://www.nginx.com" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/nginx/nginx-icon.svg" alt="nginx" title="nginx" width="60"
-    height="60" />
-</a>
-<a href="" target="_blank" rel="noreferrer">
-  <img src="https://img.icons8.com/color/344/cloud.png" alt="cloud" title="cloud" width="60" height="60" />
-</a>
-<a href="" target="_blank" rel="noreferrer">
-  <img src="https://img.icons8.com/color/344/load-balancer.png" alt="networking" title="networking" width="60"
-    height="60" />
-</a>
-</div>
+I build Kubernetes platforms that development teams can ship on with confidence: Terraform, GitOps with ArgoCD and secure CI/CD on GitHub Actions. Nearly 10 years in, from systems administration to running EKS and GKE in production.
 
-## Skills
-<div align="center">  
-<a href="https://www.elastic.co" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch"
-    title="elasticsearch" width="60" height="60" />
-</a>
-<a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana"
-    width="60" height="60" />
-</a>
-<a href="https://mariadb.org/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" title="mariadb"
-    width="60" height="60" />
-</a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg" alt="MySQL" title="MySQL" width="60"
-    height="60" />
-</a>
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-  <img
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg"
-    alt="postgresql" title="postgresql" width="60" height="60" />
-</a>
-<a href="https://redis.io" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg"
-    alt="redis" title="redis" width="60" height="60" />
-</a>
-<a href="https://www.vagrantup.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/vagrantup/vagrantup-icon.svg" alt="vagrant" title="vagrant"
-    width="60" height="60" />
-</a>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="python" title="python" width="60"
-    height="60" />
-</a>
-</div>
-  
-## Connect with me
-<br/>
-<div align="center">
-<a href="https://github.com/diniguezcabrera" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/daniel-iniguez-cabrera" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>  
-</div>
+## What I do
+
+- Cloud infrastructure on AWS and Google Cloud: networking, identity and access, databases, storage and serverless
+- Infrastructure as code and configuration management with Terraform, Terragrunt and Ansible
+- CI/CD and developer self-service: GitHub Actions, GitLab CI, Jenkins and GitOps with ArgoCD
+- Containers and orchestration: Docker, Kubernetes (EKS, GKE) and Helm
+- Observability and cost control: Prometheus, Grafana, Loki, Datadog and FinOps practices
+- Security by default: least privilege, no stored cloud credentials (OIDC), hardened images
+- Linux, hybrid and on-premises infrastructure: virtualization, networking and VPN
+- Technical assessments, migrations and roadmaps, from the first proposal to delivery
+
+## Toolbox
+
+<table>
+<tr><td><b>Cloud</b></td><td><img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge" alt="AWS" /> <img src="https://img.shields.io/badge/Google%20Cloud-1A5FD0?style=for-the-badge" alt="Google Cloud" /></td></tr>
+<tr><td><b>Platform</b></td><td><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge" alt="Kubernetes" /> <img src="https://img.shields.io/badge/Karpenter-2F7D4A?style=for-the-badge" alt="Karpenter" /> <img src="https://img.shields.io/badge/Docker-1D6FAE?style=for-the-badge" alt="Docker" /> <img src="https://img.shields.io/badge/Helm-E6E8EB?style=for-the-badge" alt="Helm" /></td></tr>
+<tr><td><b>Code &amp; delivery</b></td><td><img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge" alt="Terraform" /> <img src="https://img.shields.io/badge/Ansible-C00000?style=for-the-badge" alt="Ansible" /> <img src="https://img.shields.io/badge/Terragrunt-E6E8EB?style=for-the-badge" alt="Terragrunt" /> <img src="https://img.shields.io/badge/GitHub%20Actions-1F6FD1?style=for-the-badge" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge" alt="ArgoCD" /></td></tr>
+<tr><td><b>Observability</b></td><td><img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge" alt="Prometheus" /> <img src="https://img.shields.io/badge/OpenCost-2A3038?style=for-the-badge" alt="OpenCost" /> <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge" alt="Grafana" /> <img src="https://img.shields.io/badge/Loki-E6E8EB?style=for-the-badge" alt="Loki" /></td></tr>
+<tr><td><b>Scripting</b></td><td><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge" alt="Python" /> <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge" alt="Bash" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge" alt="Linux" /></td></tr>
+</table>
+
+## Off the clock
+
+At home I run a small Kubernetes cluster on Proxmox, all set up with code, with its own monitoring and backups that I actually test restoring. It's where I try new tools before suggesting them at work.
+
+<a href="https://diniguezcabrera.github.io/"><img src="https://img.shields.io/badge/Website-2A3038?style=for-the-badge" alt="Website" /></a>
